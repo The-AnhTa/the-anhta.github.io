@@ -20,7 +20,7 @@ My journey: Vinh Phuc &rarr; Ha Noi (Vietnam) &rarr; Budapest (Hungary) &rarr; O
 
 **Recent News:**
 
-1. *12/2026*: A paper led by Tuan Nguyen (Warwick) has been accepted as an AAMAS 2027 Findings. This is a collaboration with Tuan Nguyen and Long Tran-Thanh (Warwick) in which we use coupling of submodular functions to design a new method for training free alignment of multiple objectives. [Paper](https://arxiv.org/abs/2612.38706)
+1. *12/2026*: A paper with Tuan Nguyen and Long Tran-Thanh on submodular coupling for alignment was accepted as AAMAS 2027 Findings. [Paper](https://arxiv.org/abs/2612.38706)
 
 1. *12/2026:* A paper with Sid Chau on verifiable outsourcing computation accepted to AsiaCCS 2027. [Paper](https://eprint.iacr.org/2026/3311)
 
