@@ -10,7 +10,7 @@ redirect_from:
 
 My name is The-Anh Ta (Tạ Thế Anh in Vietnamese). I'm a Research Scientist at The Commonwealth Scientific and Industrial Research Organisation (CSIRO), Australia. I do research in Applied Cryptography (Digital Signature, Zero-Knowledge Proof, Quantum-Safe Transition), Machine Learning (Sparsity, Robustness), and more recently on Energy Cybersecurity. 
 
-I obtained my PhD in Mathematics from the University of Paris-Saclay, Orsay, France. 
+My PhD was in Mathematics at the University of Paris-Saclay, Orsay, France. 
 Before that, I did my undergraduate studies (BSc and MSc) in Mathematics at the Eötvös Loránd University (ELTE) in Budapest, Hungary.
 
 I grew up in [Vinh Phuc (renamed to Phu Tho since 2025), Viet Nam](https://en.wikipedia.org/wiki/V%C4%A9nh_Ph%C3%BAc_province).
