@@ -19,6 +19,8 @@ My journey: Vinh Phuc &rarr; Ha Noi (Vietnam) &rarr; Budapest (Hungary) &rarr; O
 
 **Recent News:**
 
+1. *29/12/2026*: A manuscript on quantum query lower bound for four-cycle detection in graph is posted at [Paper](https://github.com/The-AnhTa/Omega-N-13-12-Quantum-Query-Lower-Bound-for-Four-Cycle-Detection).
+
 1. *12/2026*: A paper with Tuan Nguyen and Long Tran-Thanh on submodular coupling for alignment was accepted as AAMAS 2027 Findings. [Paper](https://arxiv.org/abs/2612.38706)
 
 1. *12/2026:* A paper with Sid Chau on verifiable outsourcing computation accepted to AsiaCCS 2027. [Paper](https://eprint.iacr.org/2026/3311)
